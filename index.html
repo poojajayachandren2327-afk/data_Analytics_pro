@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analytics Wave</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- SheetJS for reading Excel files -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <!-- Chart.js for creating charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Data Analytics Wave</h1>
+    <p>Automated Excel Data Analysis &amp; Dashboard Generator</p>
+  </header>
+
+  <main class="container">
+    <section class="upload-box">
+      <h2>Upload Your Excel File</h2>
+      <input type="file" id="excelFile" accept=".xlsx, .xls, .csv" />
+      <button id="process-btn" type="button">Analyze Data</button>
+    </section>
+
+    <section id="dashboard-container" class="dashboard">
+      <p id="status-msg">Select an Excel file and click <strong>Analyze Data</strong>.</p>
+      <div class="chart-wrapper">
+        <canvas id="myChart"></canvas>
+      </div>
+      <div id="table-container"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

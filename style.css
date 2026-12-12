@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f6fb;
+  color: #1e293b;
+}
+
+.header {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+.header p {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+.upload-box,
+.dashboard {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+.upload-box h2 {
+  margin-bottom: 14px;
+  font-size: 1.2rem;
+}
+
+#excelFile {
+  margin-right: 12px;
+  margin-bottom: 10px;
+}
+
+#process-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#process-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.chart-wrapper {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #e2e8f0;
+}
